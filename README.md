@@ -2,7 +2,7 @@
 
 > An AI agent that finds the promises you make in emails, WhatsApp chats and meeting notes, then does the follow-up work for you: drafts the email, the calendar invite or the document. Nothing is sent until you approve.
 
-**Live demo:** https://YOUR-VERCEL-URL.vercel.app  <!-- replace after deploying -->
+**Live demo:** https://vaada-ai.vercel.app  <!-- replace after deploying -->
 **Video walkthrough:** https://youtu.be/YOUR-VIDEO-ID  <!-- replace after uploading -->
 **Built by:** [Ayush Kumar](https://ayushjaiswal.online) · Assignment 8: AI-Powered Startup Replication Challenge
 
@@ -158,7 +158,7 @@ Full step-by-step guide, including deployment: [`docs/SETUP.md`](docs/SETUP.md).
 
 ## 9. Live deployment
 
-- **App:** https://YOUR-VERCEL-URL.vercel.app
+- **App:** https://vaada-ai.vercel.app
 - **Developer portfolio:** https://ayushjaiswal.online
 
 ## 10. Future scope
