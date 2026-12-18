@@ -95,9 +95,14 @@ Deadline: ${c.deadline || "none"}
 Original sentence: "${c.source_excerpt || "-"}"`,
     });
 
+    // Some models return "\\n" as literal text - turn it into real line breaks.
+    const clean = (v) =>
+      typeof v === "string" ? v.replace(/\\r\\n|\\n/g, "\n").replace(/\\t/g, "  ") : Array.isArray(v) ? v.map(clean) : v;
+    const payload = Object.fromEntries(Object.entries(args).map(([k, v]) => [k, clean(v)]));
+
     const { data: action, error: insErr } = await supabase
       .from("actions")
-      .insert({ commitment_id: c.id, tool: name, payload: args, reasoning: thought || null })
+      .insert({ commitment_id: c.id, tool: name, payload, reasoning: thought || null })
       .select()
       .single();
     if (insErr) throw new Error(insErr.message);
